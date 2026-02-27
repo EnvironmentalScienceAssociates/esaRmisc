@@ -12,6 +12,6 @@
 #' wy_week(as.Date(c("2016-10-01", "2017-01-01")))
 #'
 
-wy_week <- function(x){
+wy_week <- function(x) {
   (wy_yday(x) - 1) %/% 7 + 1
 }

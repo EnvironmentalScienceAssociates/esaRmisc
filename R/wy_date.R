@@ -11,7 +11,6 @@
 #' wy_date(x = seq(1, 361, 60), y = 2011)
 #'
 
-wy_date <- function(x, y){
+wy_date <- function(x, y) {
   as.Date(paste0(y - 1, "-10-01")) + (x - 1)
 }
-

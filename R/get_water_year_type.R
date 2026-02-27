@@ -13,7 +13,7 @@
 #' get_water_year_type(1900:1906, "SJR")
 #' get_water_year_type(2014:2020)
 
-get_water_year_type <- function(water_year, valley = c("SAC", "SJR")){
+get_water_year_type <- function(water_year, valley = c("SAC", "SJR")) {
   valley <- match.arg(valley)
   d <- esaRmisc::water_year_type
   dsub <- d[d$Valley == valley, ]

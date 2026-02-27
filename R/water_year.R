@@ -12,7 +12,7 @@
 #' water_year(as.Date(x))
 #' water_year(as.Date(x)) == format(as.Date(x), "%Y")
 
-water_year <- function(x){
+water_year <- function(x) {
   x_lt <- as.POSIXlt(x)
   x_lt$year + 1900L + ifelse(x_lt$mon + 1L >= 10L, 1L, 0L)
 }

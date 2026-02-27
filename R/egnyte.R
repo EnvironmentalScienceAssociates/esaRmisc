@@ -6,10 +6,14 @@
 #' @export
 #'
 
-split_egnyte_path <- function(){
+split_egnyte_path <- function() {
   out = readClipboard()
   path_pieces = strsplit(out, "\\\\")[[1]]
-  pp_dq = sapply(path_pieces, function(x) paste0("\"", x, "\""),
-                 simplify = TRUE, USE.NAMES = FALSE)
+  pp_dq = sapply(
+    path_pieces,
+    function(x) paste0("\"", x, "\""),
+    simplify = TRUE,
+    USE.NAMES = FALSE
+  )
   cat(pp_dq, sep = ", ")
 }

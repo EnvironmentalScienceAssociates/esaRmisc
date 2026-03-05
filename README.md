@@ -9,7 +9,7 @@ R package with miscellaneous convenience functions used in projects at [ESA](htt
 #### GitHub
 
 ```
-remotes::install_github("EnvironmentalScienceAssociates/fulcrumr")
+remotes::install_github("EnvironmentalScienceAssociates/esaRmisc")
 ```
 
 #### R-universe

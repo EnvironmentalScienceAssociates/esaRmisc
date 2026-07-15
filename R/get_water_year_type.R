@@ -15,7 +15,7 @@
 
 get_water_year_type <- function(water_year, valley = c("SAC", "SJR")) {
   valley <- match.arg(valley)
-  d <- esaRmisc::water_year_type
+  d <- esaRmisc::get_wy_type_table()
   dsub <- d[d$Valley == valley, ]
   dsub$WaterYearType[match(water_year, dsub$WaterYear)]
 }

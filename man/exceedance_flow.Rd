@@ -14,6 +14,13 @@ exceedance_flow(flow, probs)
 \description{
 Calculate flow value that meet a vector of exceedance probabilities
 }
+\details{
+Flows are linearly interpolated between the exceedance probabilities
+returned by \code{\link[=exceedance_prob]{exceedance_prob()}}. Probabilities smaller than the smallest
+observed exceedance probability return the maximum flow, and probabilities
+larger than the largest observed exceedance probability return the minimum
+flow. Missing flows are ignored.
+}
 \examples{
 exceedance_flow(runif(30, 0, 10000), seq(0.1, 0.9, 0.1))
 

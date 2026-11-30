@@ -12,6 +12,13 @@ exceedance_prob(flow)
 \description{
 Calculate exceedance probability for a flow time series
 }
+\details{
+Exceedance probability is the probability that a flow will be equaled or
+exceeded, calculated as \code{M / (n + 1)}, where \code{M} is the number of flows
+greater than or equal to a given flow (i.e., rank with the largest flow = 1)
+and \code{n} is the number of non-missing flows. Tied flows share the same
+probability. Missing flows are excluded from the calculation and return \code{NA}.
+}
 \examples{
 exceedance_prob(runif(30, 0, 10000))
 
